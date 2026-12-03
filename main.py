@@ -69,7 +69,7 @@ def ev(b):
   for d in((0,1,2,3) if p%2==0 else MD[p]):
    j=TB[i][d][0]
    if j>=0 and not b[j]:mob+=1 if p<3 else -1
- return s+3*mob
+ return s+5*mob
 INF=10**9
 nd=0
 BUD=10000
